@@ -1,9 +1,9 @@
 # Dissertations: Using Monte-Carlo Simulations to Determine Nuclear-Weapon Related Passive Radiation Signatures and Their Uniqueness in Verification
 
 **Author:** Christopher Fichtlscherer  
-**Institution:** RWTH Aachen
-**Date of Defense:** August 26, 2025
-**Reviewers:** Prof. Dr. Malte Göttsche, Prof. Dr. Achim Stahl
+**Institution:** RWTH Aachen  
+**Date of Defense:** August 26, 2025  
+**Reviewers:** Prof. Dr. Malte Göttsche, Prof. Dr. Achim Stahl  
 
 ## Abstract
  
